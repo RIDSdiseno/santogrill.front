@@ -97,6 +97,13 @@ function NavInterna() {
               </p>
             </div>
           </div>
+          <div className="mt-10 pt-6 border-t border-borde/30 flex flex-wrap items-center justify-between gap-3 text-[12px] text-ceniza">
+            <span>© {new Date().getFullYear()} Santo Grill Chile · Jonathan Andres Saavedra Flores E.I.R.L. · RUT 77.794.151-8</span>
+            <div className="flex gap-4">
+              <Link to="/politica-privacidad" className="hover:text-hueso transition-colors">Política de privacidad</Link>
+              <Link to="/aviso-legal" className="hover:text-hueso transition-colors">Aviso legal</Link>
+            </div>
+          </div>
         </div>
       </footer>
     </>

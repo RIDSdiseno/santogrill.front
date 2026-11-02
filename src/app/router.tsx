@@ -17,6 +17,8 @@ import VisitasPage from '../pages/portal/VisitasPage';
 import ContenidoPage from '../pages/portal/ContenidoPage';
 import ProductosPage from '../pages/portal/ProductosPage';
 import BannersPage from '../pages/portal/BannersPage';
+import PoliticaPrivacidadPage from '../pages/PoliticaPrivacidadPage';
+import AvisoLegalPage from '../pages/AvisoLegalPage';
 import NotFoundPage from '../pages/NotFoundPage';
 
 export const router = createBrowserRouter([
@@ -27,7 +29,9 @@ export const router = createBrowserRouter([
       { path: '/eventos', element: <HomePage /> },
       { path: '/tienda', element: <TiendaPage /> },
       { path: '/agenda', element: <AgendaPage /> },
-      { path: '/pago/resultado', element: <PagoResultadoPage /> }
+      { path: '/pago/resultado', element: <PagoResultadoPage /> },
+      { path: '/politica-privacidad', element: <PoliticaPrivacidadPage /> },
+      { path: '/aviso-legal', element: <AvisoLegalPage /> }
     ]
   },
   { path: '/portal/login', element: <LoginPage /> },
