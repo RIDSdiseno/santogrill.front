@@ -6,16 +6,18 @@ const CL = 'https://res.cloudinary.com/dvqpmttci/image/upload';
 const CROP = 'f_auto,q_auto,c_crop,w_1456,h_620,g_north';
 const SLIDES = [
   { src: `${CL}/${CROP}/v1791896411/sto2_xpwa3n.png`, label: 'ASADO AL PALO', titulo: 'A FUEGO LENTO,\nCOMO DEBE SER' },
-  { src: `${CL}/${CROP}/v1791896411/sto3_fc4tnu.png`, label: 'PIZZAS ARTESANALES', titulo: 'MASA MADRE,\nSABOR REAL' },
+  { src: '/images/ev-carrito1.png', label: 'ARRIENDA NUESTRO CARRITO', titulo: 'LLEVAMOS EL\nSABOR A TU EVENTO' },
   { src: `${CL}/${CROP}/v1791896418/sto4_ttsqvq.png`, label: 'PARRILLA & ASADOS', titulo: 'TU EVENTO,\nNUESTRO FUEGO' },
   { src: `${CL}/${CROP}/v1791896418/sto5_rmqqrd.png`, label: 'CATERING', titulo: 'DESDE 10\nPERSONAS' },
   { src: `${CL}/${CROP}/v1791896411/sto2_xpwa3n.png`, label: 'CELEBRACIONES', titulo: 'SANTIAGO\nY ALREDEDORES' },
 ];
 
 const GALERIA = [
+  { src: '/images/ev-carrito1.png', alt: 'Carrito Santo Grill', grande: true },
+  { src: '/images/ev-carrito2.png', alt: 'Carrito Santo Grill en evento', grande: true },
   { src: '/images/ev-g1-costillar.jpg', alt: 'Costillar BBQ', grande: true },
-  { src: '/images/ev-g2-carne-fuego.jpg', alt: 'Carne al fuego', grande: true },
-  { src: '/images/ev-g3-parrilla.jpg', alt: 'Parrilla completa', grande: true },
+  { src: '/images/ev-g2-carne-fuego.jpg', alt: 'Carne al fuego', grande: false },
+  { src: '/images/ev-g3-parrilla.jpg', alt: 'Parrilla completa', grande: false },
   { src: '/images/ev-g4-tabla-carnes.jpg', alt: 'Tabla de carnes', grande: false },
   { src: '/images/ev-g5-tabla-compartir.jpg', alt: 'Tabla para compartir', grande: false },
   { src: '/images/ev-g7-brasas.jpg', alt: 'Fuego y brasas', grande: false },
@@ -25,10 +27,10 @@ const GALERIA = [
 ];
 
 const CATEGORIAS_EVENTO = [
+  { src: '/images/ev-carrito1.png', titulo: 'CARRITO SANTO GRILL', desc: 'Arrienda nuestro carrito para tu evento. Hamburguesas, pizzas, costillas y más.' },
   { src: '/images/ev-cat1-hamburguesa.jpg', titulo: 'HAMBURGUESAS', desc: 'Smash burgers, hamburguesas gourmet, papas y acompañamientos.' },
   { src: '/images/ev-cat2-carnes.jpg', titulo: 'PARRILLA & ASADOS', desc: 'Carnes, costillar, acompañamientos y la experiencia parrillera.' },
-  { src: '/images/ev-cat3-corporativo.jpg', titulo: 'EVENTOS CORPORATIVOS', desc: 'Una experiencia gastronómica diferente para tu equipo y clientes.' },
-  { src: '/images/ev-cat4-celebracion.jpg', titulo: 'CELEBRACIONES PRIVADAS', desc: 'Cumpleaños, matrimonios, reuniones y mucho más.' },
+  { src: '/images/ev-carrito2.png', titulo: 'EVENTOS CORPORATIVOS Y PRIVADOS', desc: 'Llevamos la experiencia Santo Grill a tu evento. Cumpleaños, matrimonios y más.' },
 ];
 
 const PASOS = [
