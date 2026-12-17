@@ -154,7 +154,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-[1240px] px-6 grid lg:grid-cols-2 gap-12 items-start">
           <div>
             <div className="flex items-center gap-2 mb-4"><div className="w-8 h-0.5 bg-brasa" /></div>
-            <h2 className="display font-black text-4xl sm:text-5xl text-carbon leading-tight">
+            <h2 className="display font-black text-4xl sm:text-5xl text-hueso leading-tight">
               TÚ INVITA.<br />
               <span className="text-brasa">NOSOTROS HACEMOS<br />EL RESTO.</span>
             </h2>
@@ -165,7 +165,7 @@ export default function HomePage() {
                 <div className="w-12 h-12 rounded-full bg-brasa flex items-center justify-center flex-shrink-0">
                   <span className="display font-black text-[15px] text-carbon">{paso.n}</span>
                 </div>
-                <div className="display font-black text-[15px] text-carbon">{paso.titulo}</div>
+                <div className="display font-black text-[15px] text-hueso">{paso.titulo}</div>
                 <p className="text-[13px] text-ceniza leading-relaxed">{paso.desc}</p>
               </div>
             ))}
